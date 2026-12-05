@@ -2,7 +2,7 @@
   const APPS = {
     fluxget: {
       name: "FluxGet Download Accelerator",
-      version: "v1.1.0",
+      version: "v1.1.1",
       desc: "8x dynamic range segmentation, auto-closing popup, and Chrome MV3 bridge.",
       img: "assets/fluxget-preview.png",
       alt: "FluxGet multi-connection download manager desktop interface",
