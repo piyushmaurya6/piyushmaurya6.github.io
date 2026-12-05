@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piyush Maurya: Windows Desktop Software Hub</title>
+  <meta name="description" content="Open-source Windows 10 and 11 desktop software by Piyush Maurya: FluxGet, Master Downloader & FlowDL, WinFlow, and WinCrate." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/fluxget-preview.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="slab-nav">
+    <div class="container slab-nav__inner">
+      <a href="#" class="wordmark">
+        <span class="wordmark__badge" aria-hidden="true">PM</span>
+        <span>Piyush Maurya</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#apps">Apps</a>
+        <a href="#downloads">Direct Builds</a>
+        <a href="#about">Engineering</a>
+        <a href="https://github.com/piyushmaurya6">GitHub</a>
+      </nav>
+      <a class="key key--primary key--compact" href="https://github.com/piyushmaurya6?tab=repositories">GitHub Repositories</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-stage">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Native Windows tools, built without bloat.</h1>
+          <p class="lead">
+            Open-source desktop applications with standalone Windows installers and automatic GitHub release updates.
+          </p>
+          <div class="hero-actions">
+            <a class="key key--primary" href="#apps">Explore all 4 apps</a>
+            <a class="key" href="#downloads">Direct .exe builds</a>
+          </div>
+        </div>
+
+        <div class="stage-panel" aria-live="polite">
+          <div class="stage-toolbar">
+            <div class="switcher-tray" id="hero-switcher" role="tablist" aria-label="Switch featured application">
+              <button type="button" role="tab" aria-selected="true" class="key key--compact key--active" data-hero-app="fluxget">FluxGet</button>
+              <button type="button" role="tab" aria-selected="false" class="key key--compact" data-hero-app="flowdl">FlowDL</button>
+              <button type="button" role="tab" aria-selected="false" class="key key--compact" data-hero-app="winflow">WinFlow</button>
+              <button type="button" role="tab" aria-selected="false" class="key key--compact" data-hero-app="wincrate">WinCrate</button>
+            </div>
+            <span id="hero-app-version" class="mono-tag">v1.1.0</span>
+          </div>
+
+          <figure class="stage-shot">
+            <img id="hero-app-img" src="assets/fluxget-preview.png" alt="FluxGet multi-connection download manager desktop interface" />
+          </figure>
+
+          <div class="stage-foot">
+            <div class="stage-foot__meta">
+              <strong id="hero-app-name">FluxGet Download Accelerator</strong>
+              <span id="hero-app-desc">8x dynamic range segmentation, auto-closing popup, and Chrome MV3 bridge.</span>
+            </div>
+            <a id="hero-app-link" class="key key--primary key--compact" href="https://piyushmaurya6.github.io/fluxget/">Open app page</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="band">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <h2>Applications built for daily Windows work</h2>
+            <p>Click any application below to open its dedicated website, watch its launch film, or grab the installer.</p>
+          </div>
+          <div class="filter-tray" id="category-filter" role="tablist" aria-label="Filter applications by category">
+            <button type="button" role="tab" aria-selected="true" class="key key--compact key--active" data-filter="all">All apps</button>
+            <button type="button" role="tab" aria-selected="false" class="key key--compact" data-filter="media">Media &amp; Downloads</button>
+            <button type="button" role="tab" aria-selected="false" class="key key--compact" data-filter="voice">Voice</button>
+            <button type="button" role="tab" aria-selected="false" class="key key--compact" data-filter="system">System</button>
+          </div>
+        </div>
+
+        <div class="apps-grid" id="apps-grid">
+          <article class="app-panel" data-cat="media" data-repo="fluxget">
+            <a class="app-panel__thumb" href="https://piyushmaurya6.github.io/fluxget/">
+              <img src="assets/fluxget-preview.png" alt="FluxGet Workspace Screenshot" />
+            </a>
+            <div class="app-panel__body">
+              <div class="app-panel__top">
+                <a class="app-panel__title" href="https://piyushmaurya6.github.io/fluxget/">FluxGet</a>
+                <span class="mono-tag" data-ver-for="fluxget">v1.1.0</span>
+              </div>
+              <p class="app-panel__desc">
+                Modern multi-connection download accelerator with Chrome MV3 integration, HLS/DASH muxing, tray autostart, and an auto-closing floating progress popup.
+              </p>
+              <div class="app-panel__meta">
+                <span class="meta-chip">Windows 10/11 (x64)</span>
+                <span class="meta-chip">Chrome MV3 Extension</span>
+                <span class="meta-chip">GitHub Auto-Updater</span>
+              </div>
+              <div class="app-panel__actions">
+                <a class="key key--primary key--compact" href="https://piyushmaurya6.github.io/fluxget/">Open app page</a>
+                <a class="key key--compact" data-dl-for="fluxget" href="https://github.com/piyushmaurya6/fluxget/releases/latest/download/FluxGet-Setup-1.1.0.exe">Setup .exe</a>
+                <a class="key key--compact" href="https://github.com/piyushmaurya6/fluxget">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-panel" data-cat="media" data-repo="master-downloader">
+            <a class="app-panel__thumb" href="https://piyushmaurya6.github.io/master-downloader/">
+              <img src="assets/flowdl-preview.png" alt="Master Downloader and FlowDL Studio Screenshot" />
+            </a>
+            <div class="app-panel__body">
+              <div class="app-panel__top">
+                <a class="app-panel__title" href="https://piyushmaurya6.github.io/master-downloader/">Master Downloader &amp; FlowDL</a>
+                <span class="mono-tag" data-ver-for="master-downloader">v1.1.0</span>
+              </div>
+              <p class="app-panel__desc">
+                Tauri v2 and Rust media suite uniting YouTube 4K/8K (FlowDL Booth), Instagram Carousels (InstaFlow), and Facebook HD (FlowFB) with lossless FLAC extraction.
+              </p>
+              <div class="app-panel__meta">
+                <span class="meta-chip">4 Standalone Booths</span>
+                <span class="meta-chip">yt-dlp + FFmpeg 8</span>
+                <span class="meta-chip">GitHub Auto-Updater</span>
+              </div>
+              <div class="app-panel__actions">
+                <a class="key key--primary key--compact" href="https://piyushmaurya6.github.io/master-downloader/">Open app page</a>
+                <a class="key key--compact" data-dl-for="master-downloader" href="https://github.com/piyushmaurya6/master-downloader/releases/latest/download/FlowDL_1.0.0_x64-setup.exe">FlowDL .exe</a>
+                <a class="key key--compact" href="https://github.com/piyushmaurya6/master-downloader">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-panel" data-cat="voice" data-repo="winflow">
+            <a class="app-panel__thumb" href="https://piyushmaurya6.github.io/winflow/">
+              <img src="assets/winflow-preview.png" alt="WinFlow Voice Dictation Banner" />
+            </a>
+            <div class="app-panel__body">
+              <div class="app-panel__top">
+                <a class="app-panel__title" href="https://piyushmaurya6.github.io/winflow/">WinFlow</a>
+                <span class="mono-tag" data-ver-for="winflow">v1.4.1</span>
+              </div>
+              <p class="app-panel__desc">
+                Fast voice dictation on Alt+X with 0.8s paste latency across any Windows app, supporting Hinglish, Hindi, English, 8 cloud AI providers, and offline faster-whisper.
+              </p>
+              <div class="app-panel__meta">
+                <span class="meta-chip">Alt+X Global Shortcut</span>
+                <span class="meta-chip">Offline + 8 Cloud APIs</span>
+                <span class="meta-chip">SHA-256 Auto-Updater</span>
+              </div>
+              <div class="app-panel__actions">
+                <a class="key key--primary key--compact" href="https://piyushmaurya6.github.io/winflow/">Open app page</a>
+                <a class="key key--compact" data-dl-for="winflow" href="https://github.com/piyushmaurya6/winflow/releases/latest/download/WinFlow-Setup.exe">Setup .exe</a>
+                <a class="key key--compact" href="https://github.com/piyushmaurya6/winflow">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-panel" data-cat="system" data-repo="wincrate">
+            <a class="app-panel__thumb" href="https://piyushmaurya6.github.io/wincrate/">
+              <img src="assets/wincrate-preview.png" alt="WinCrate Workbench Screenshot" />
+            </a>
+            <div class="app-panel__body">
+              <div class="app-panel__top">
+                <a class="app-panel__title" href="https://piyushmaurya6.github.io/wincrate/">WinCrate</a>
+                <span class="mono-tag" data-ver-for="wincrate">v1.1.0</span>
+              </div>
+              <p class="app-panel__desc">
+                Inspect any software already installed on Windows and press it into a standalone, icon-stamped Setup .exe with tokenized registry and AppData snapshots.
+              </p>
+              <div class="app-panel__meta">
+                <span class="meta-chip">Built-in .NET csc.exe</span>
+                <span class="meta-chip">11.4 MB Portable</span>
+                <span class="meta-chip">GitHub Auto-Updater</span>
+              </div>
+              <div class="app-panel__actions">
+                <a class="key key--primary key--compact" href="https://piyushmaurya6.github.io/wincrate/">Open app page</a>
+                <a class="key key--compact" data-dl-for="wincrate" href="https://github.com/piyushmaurya6/wincrate/releases/latest/download/WinCrate_1.1.0_Setup.exe">Setup .exe</a>
+                <a class="key key--compact" href="https://github.com/piyushmaurya6/wincrate">Source</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads" class="band">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <h2>Direct release builds &amp; update matrix</h2>
+            <p>Every binary connects cleanly to GitHub Releases so installed apps notify you automatically when updates publish.</p>
+          </div>
+        </div>
+
+        <div class="table-shell">
+          <table class="ledger-table">
+            <thead>
+              <tr>
+                <th>Application</th>
+                <th>Release</th>
+                <th>Auto-Updater</th>
+                <th>Windows Installer</th>
+                <th>Product Page</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>FluxGet</td>
+                <td class="mono-cell" data-ver-for="fluxget">v1.1.0</td>
+                <td>Built-in GitHub Releases</td>
+                <td><a data-dl-for="fluxget" href="https://github.com/piyushmaurya6/fluxget/releases/latest/download/FluxGet-Setup-1.1.0.exe">FluxGet-Setup-1.1.0.exe</a></td>
+                <td><a href="https://piyushmaurya6.github.io/fluxget/">piyushmaurya6.github.io/fluxget</a></td>
+              </tr>
+              <tr>
+                <td>Master Downloader &amp; FlowDL</td>
+                <td class="mono-cell" data-ver-for="master-downloader">v1.1.0</td>
+                <td>Built-in GitHub Releases</td>
+                <td><a data-dl-for="master-downloader" href="https://github.com/piyushmaurya6/master-downloader/releases/latest/download/FlowDL_1.0.0_x64-setup.exe">FlowDL_1.0.0_x64-setup.exe</a></td>
+                <td><a href="https://piyushmaurya6.github.io/master-downloader/">piyushmaurya6.github.io/master-downloader</a></td>
+              </tr>
+              <tr>
+                <td>WinFlow</td>
+                <td class="mono-cell" data-ver-for="winflow">v1.4.1</td>
+                <td>Built-in SHA-256 Updater</td>
+                <td><a data-dl-for="winflow" href="https://github.com/piyushmaurya6/winflow/releases/latest/download/WinFlow-Setup.exe">WinFlow-Setup.exe</a></td>
+                <td><a href="https://piyushmaurya6.github.io/winflow/">piyushmaurya6.github.io/winflow</a></td>
+              </tr>
+              <tr>
+                <td>WinCrate</td>
+                <td class="mono-cell" data-ver-for="wincrate">v1.1.0</td>
+                <td>Built-in GitHub Releases</td>
+                <td><a data-dl-for="wincrate" href="https://github.com/piyushmaurya6/wincrate/releases/latest/download/WinCrate_1.1.0_Setup.exe">WinCrate_1.1.0_Setup.exe</a></td>
+                <td><a href="https://piyushmaurya6.github.io/wincrate/">piyushmaurya6.github.io/wincrate</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="graphite-band">
+      <div class="container">
+        <h2>How every build is engineered</h2>
+        <p class="lead">Fast local tools designed for people who value clean execution over cloud subscriptions.</p>
+
+        <div class="principles-grid">
+          <div class="principle-row">
+            <h3>Automatic update checks</h3>
+            <p>Every desktop app queries GitHub Releases non-blockingly on launch and surfaces verified installer links inside Settings.</p>
+            <code class="token">GET /repos/piyushmaurya6/&lt;app&gt;/releases/latest</code>
+          </div>
+          <div class="principle-row">
+            <h3>Zero-admin per-user setups</h3>
+            <p>Clean installers and single-file portable executables run without manual Python, Node, or Visual Studio runtimes.</p>
+            <code class="token">PrivilegesRequired=lowest</code>
+          </div>
+          <div class="principle-row">
+            <h3>Zero ads or telemetry</h3>
+            <p>All processing, queues, transcripts, and archives stay locally on your own disk under open source licenses.</p>
+            <code class="token">MIT / GPLv3 Open Source</code>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-cols">
+      <div>
+        <div class="wordmark">
+          <span class="wordmark__badge" aria-hidden="true">PM</span>
+          <span>Piyush Maurya</span>
+        </div>
+        <p class="footer-note">Independent Windows desktop software portfolio hosted on GitHub Pages.</p>
+      </div>
+
+      <div>
+        <h3>App Websites</h3>
+        <ul>
+          <li><a href="https://piyushmaurya6.github.io/fluxget/">FluxGet</a></li>
+          <li><a href="https://piyushmaurya6.github.io/master-downloader/">Master Downloader &amp; FlowDL</a></li>
+          <li><a href="https://piyushmaurya6.github.io/winflow/">WinFlow</a></li>
+          <li><a href="https://piyushmaurya6.github.io/wincrate/">WinCrate</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Source Repositories</h3>
+        <ul>
+          <li><a href="https://github.com/piyushmaurya6/fluxget">piyushmaurya6/fluxget</a></li>
+          <li><a href="https://github.com/piyushmaurya6/master-downloader">piyushmaurya6/master-downloader</a></li>
+          <li><a href="https://github.com/piyushmaurya6/winflow">piyushmaurya6/winflow</a></li>
+          <li><a href="https://github.com/piyushmaurya6/wincrate">piyushmaurya6/wincrate</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Releases &amp; Profile</h3>
+        <ul>
+          <li><a href="https://github.com/piyushmaurya6">GitHub Profile</a></li>
+          <li><a href="https://github.com/piyushmaurya6/fluxget/releases/latest">FluxGet Releases</a></li>
+          <li><a href="https://github.com/piyushmaurya6/master-downloader/releases/latest">FlowDL Releases</a></li>
+          <li><a href="https://github.com/piyushmaurya6/wincrate/releases/latest">WinCrate Releases</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
