@@ -38,14 +38,21 @@
   width: 28px;
   height: 28px;
   border-radius: var(--radius-input);
-  background: var(--color-accent);
-  color: var(--color-accent-ink);
+  display: block;
+}
+
+.app-title-wrap {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  font-family: var(--font-outlier);
-  font-size: var(--text-xs);
-  font-weight: 500;
+  gap: var(--space-sm);
+}
+
+.app-logo {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-input);
+  display: block;
+  flex-shrink: 0;
 }
 
 .nav-links {
@@ -468,7 +475,7 @@
 
 .footer-cols {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
   gap: var(--space-lg);
 }
 
